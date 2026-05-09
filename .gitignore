@@ -6,7 +6,8 @@ env/
 # AGORA model files (large binary, not versioned)
 data/raw/*.mat
 
-# Notebook in progress (not ready to track yet)
+# Notebooks not ready to track yet
+AVRC_project.ipynb
 notebooks/02_network_analysis.ipynb
 
 # Jupyter checkpoints (auto-generated, not source)
