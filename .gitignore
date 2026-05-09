@@ -1,0 +1,27 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# AGORA model files (large binary, not versioned)
+data/raw/*.mat
+
+# Notebook in progress (not ready to track yet)
+notebooks/02_network_analysis.ipynb
+
+# Jupyter checkpoints (auto-generated, not source)
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Generated figures (reproducible from notebooks)
+figures/*
+!figures/.gitkeep
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# OS artefacts
+.DS_Store
+Thumbs.db
